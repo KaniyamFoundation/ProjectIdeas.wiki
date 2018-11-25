@@ -18,6 +18,19 @@
 5. Web Application for OCR
 6. Tamil Typing tutor online - Improve this - https://medium.com/@srikanthl/idea-visaipazhagu-a-web-based-typing-tutor-d447517dd3b2 - https://jsfiddle.net/logicjs/4qLnywz5/
 7. Web/Mobile app to Teach Tamil letters - http://www.thamizham.net/kal/ttenglish/cards32-u8.htm - http://tshrinivasan.blogspot.com/2015/03/blog-post_9.html
+8. wordpress to android app convertor – Why cant we convert a wordpress site as android app with RSS feeds?
+9. blog to epub convertor – fix, add images
+Here is a basic application on rails https://github.com/sathia27/blog2ebook
+Add a feature to download images and add them to ebooks.
+10. epub to apk convertor – Let us publish ebooks as mobile apps too.
+11. setup ELK for tamil literature search, build a search engine on top of it.
+Explore using ElasticSearch and Kibana for Tamil Text analysis.
+12. Analyse tamil tv/radio show audio, find how many english words are used/hour
+This paper may help
+https://www.ee.columbia.edu/~dpwe/papers/Wang03-shazam.pdf
+https://mail.python.org/pipermail/chennaipy/2017-March/001429.html
+Contact Ganesh for python implementation of this algo
+13. 
 
 ## Highly Challenged
 
