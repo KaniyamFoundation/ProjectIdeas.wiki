@@ -35,9 +35,11 @@ Tamil wikisource is having around 2000 public domain ebooks, OCRed by google OCR
 QuickWikiEditor is a Firefox plugin that enables on the page editing of wiki content.
 https://addons.mozilla.org/en-US/firefox/addon/quickwikieditor/
 
-Need to extend this plugin, to send the error words and the corrected words to a remote web application. From there, we can get the list of error words, search for them in entire ta.wikisource.org, replace with the corrected words automatically using bots.
+  Need to extend this plugin, to send the error words and the corrected words to a remote web application. From there,     
+  we can get the list of error words, search for them in entire ta.wikisource.org, replace with the corrected words   
+  automatically using bots.
 
-Extend the plugin and create a web application to get the words collection from the plugin.
+  Extend the plugin and create a web application to get the words collection from the plugin.
 
 14. Custom data updater for maps.me mobile app - https://goinggnu.wordpress.com/2018/02/12/project-idea-custom-data-updater-for-maps-me-mobile-app/
 
