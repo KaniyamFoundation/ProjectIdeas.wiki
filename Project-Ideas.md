@@ -20,8 +20,9 @@
 
 ## Highly Challenged
 
-1. Reformat Ta.wiktionary.org for easy access via API
-2. create a website like grammarly.com for easy tamil typing without errors
-3. Build a Tamil Spell checker
-4. Website to teach tamil letters like https://aamozish.com/Course_preface
+1. Build a stmmer/lemmer for Tamil - Find root word
+2. Build a Tamil Spell checker
+3. Reformat Ta.wiktionary.org for easy access via API
+4. create a website like grammarly.com for easy tamil typing without errors
+5. Website to teach tamil letters like https://aamozish.com/Course_preface
 
