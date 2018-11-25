@@ -17,6 +17,7 @@
 4. Web application for Ebooks Publishing
 5. Web Application for OCR
 6. Tamil Typing tutor online - Improve this - https://medium.com/@srikanthl/idea-visaipazhagu-a-web-based-typing-tutor-d447517dd3b2 - https://jsfiddle.net/logicjs/4qLnywz5/
+7. Web/Mobile app to Teach Tamil letters - http://www.thamizham.net/kal/ttenglish/cards32-u8.htm - http://tshrinivasan.blogspot.com/2015/03/blog-post_9.html
 
 ## Highly Challenged
 
