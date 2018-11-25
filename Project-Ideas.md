@@ -30,7 +30,16 @@ This paper may help
 https://www.ee.columbia.edu/~dpwe/papers/Wang03-shazam.pdf
 https://mail.python.org/pipermail/chennaipy/2017-March/001429.html
 Contact Ganesh for python implementation of this algo
+13. Firefox plugin for tamil wikisource proofreading 
+Tamil wikisource is having around 2000 public domain ebooks, OCRed by google OCR. We have to proofread those books manually.
+QuickWikiEditor is a Firefox plugin that enables on the page editing of wiki content.
+https://addons.mozilla.org/en-US/firefox/addon/quickwikieditor/
 
+Need to extend this plugin, to send the error words and the corrected words to a remote web application. From there, we can get the list of error words, search for them in entire ta.wikisource.org, replace with the corrected words automatically using bots.
+
+Extend the plugin and create a web application to get the words collection from the plugin.
+
+14. Custom data updater for maps.me mobile app - https://goinggnu.wordpress.com/2018/02/12/project-idea-custom-data-updater-for-maps-me-mobile-app/
 
 ## Highly Challenged
 
@@ -39,4 +48,6 @@ Contact Ganesh for python implementation of this algo
 3. Reformat Ta.wiktionary.org for easy access via API
 4. create a website like grammarly.com for easy tamil typing without errors
 5. Website to teach tamil letters like https://aamozish.com/Course_preface
+6. FlipBoard like application for Tamil
+Flipboard is a web, mobile app which gives latest content on user selected topics. Create such application for providing tamil content from web on various topics. Content contributors should give links for good articles with relevant categories, tags. Users should subscribe to categories and read the latest content.
 
