@@ -30,7 +30,7 @@ This paper may help
 https://www.ee.columbia.edu/~dpwe/papers/Wang03-shazam.pdf
 https://mail.python.org/pipermail/chennaipy/2017-March/001429.html
 Contact Ganesh for python implementation of this algo
-13. 
+
 
 ## Highly Challenged
 
