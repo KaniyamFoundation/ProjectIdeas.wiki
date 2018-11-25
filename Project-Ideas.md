@@ -20,7 +20,7 @@
 
 ## Highly Challenged
 
-1. Build a stmmer/lemmer for Tamil - Find root word
+1. Build a stemmer/lemmer for Tamil - Find root word
 2. Build a Tamil Spell checker
 3. Reformat Ta.wiktionary.org for easy access via API
 4. create a website like grammarly.com for easy tamil typing without errors
